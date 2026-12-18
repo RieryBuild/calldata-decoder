@@ -1,0 +1,11 @@
+{
+  "name": "calldata-decoder",
+  "version": "1.0.0",
+  "description": "Calldata decoder CLI: decode Ethereum/EVM transaction input data without an ABI, flag unlimited approvals, unpack multicall",
+  "main": "src/decode.js",
+  "bin": { "calldata-decoder": "src/cli.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["calldata", "decoder", "ethereum", "evm", "abi", "web3", "multicall", "permit2"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
